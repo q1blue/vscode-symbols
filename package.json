@@ -75,6 +75,6 @@
   },
   "devDependencies": {
     "@types/vscode": "^1.70.0",
-    "release-it": "^15.3.0"
+    "release-it": "^19.0.4"
   }
 }
